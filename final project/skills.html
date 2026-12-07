@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WEB 110 Final Project | Web Skills</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Web Skills</h1>
+  <p>HTML, CSS, and JavaScript: the three building blocks</p>
+</header>
+<nav>
+  <a href="index.html">Home</a>
+  <a class="active" href="skills.html">Web Skills</a>
+  <a href="careers.html">Data &amp; Careers</a>
+</nav>
+<main>
+  <div class="card">
+    <h3>1. HTML is the structure</h3>
+    <p>HTML uses tags to describe the content of a page. Most tags come in pairs: an opening tag and a closing tag. Every page has a <code>head</code> (settings and title) and a <code>body</code> (what people see).</p>
+    <pre>&lt;h1&gt;Hello&lt;/h1&gt;
+&lt;p&gt;This is a paragraph.&lt;/p&gt;
+&lt;a href="index.html"&gt;Home&lt;/a&gt;</pre>
+    <table>
+      <tr><th>Tag</th><th>What it does</th></tr>
+      <tr><td><code>&lt;h1&gt;</code> to <code>&lt;h6&gt;</code></td><td>Headings, from largest to smallest</td></tr>
+      <tr><td><code>&lt;p&gt;</code></td><td>A paragraph of text</td></tr>
+      <tr><td><code>&lt;a&gt;</code></td><td>A link to another page</td></tr>
+      <tr><td><code>&lt;img&gt;</code></td><td>An image</td></tr>
+      <tr><td><code>&lt;ul&gt;</code> / <code>&lt;ol&gt;</code></td><td>Bulleted or numbered lists</td></tr>
+    </table>
+    <!-- To add your own picture, put the file in this folder and use:
+         <img src="myphoto.jpg" alt="Describe the picture"> -->
+  </div>
+
+  <div class="card">
+    <h3>2. CSS is the style</h3>
+    <p>CSS controls colors, fonts, spacing, and layout. A CSS rule has a <strong>selector</strong> (what to style) and <strong>properties</strong> (how to style it). All pages on this site share one file, <code>style.css</code>, so a change there updates every page.</p>
+    <pre>.box{background:#facc15; border-radius:8px; transition:transform .3s}
+.box:hover{transform:scale(1.05) rotate(-2deg)}</pre>
+    <p>Try it: hover over the yellow box.</p>
+    <div class="box">Hover over me!</div>
+  </div>
+
+  <div class="card">
+    <h3>3. JavaScript is the behavior</h3>
+    <p>JavaScript makes a page interactive. Type your name and click the button. The script reads the input and changes the page without reloading it.</p>
+    <input type="text" id="nameInput" placeholder="Enter your name">
+    <button onclick="greet()">Say hello</button>
+    <div id="demo"></div>
+    <pre>function greet(){
+  var name = document.getElementById("nameInput").value;
+  document.getElementById("demo").innerHTML = "Hello, " + name + "!";
+}</pre>
+    <p><strong>How it works:</strong></p>
+    <ol>
+      <li>The button's <code>onclick</code> event runs the <code>greet()</code> function.</li>
+      <li>The function stores the typed text in a <strong>variable</strong> called <code>name</code>.</li>
+      <li>It finds the <code>demo</code> element and puts the greeting inside it.</li>
+    </ol>
+    <p>Second demo, a counter that uses a variable to remember a number:</p>
+    <button onclick="addClick()">Click me</button>
+    <div id="count">You clicked 0 times.</div>
+  </div>
+</main>
+<footer>WEB 110 Final Project &bull; Option 2: Website</footer>
+<script>
+function greet(){
+  var name = document.getElementById("nameInput").value.trim();
+  var out = document.getElementById("demo");
+  if(name === ""){
+    out.textContent = "Please type your name first.";
+  } else {
+    out.textContent = "Hello, " + name + "! Welcome to my site.";
+  }
+}
+var count = 0;
+function addClick(){
+  count = count + 1;
+  document.getElementById("count").textContent = "You clicked " + count + (count === 1 ? " time." : " times.");
+}
+</script>
+</body>
+</html>
