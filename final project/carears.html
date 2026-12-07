@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WEB 110 Final Project | Data &amp; Careers</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Data &amp; Careers</h1>
+  <p>Where information lives, and where a tech education can lead</p>
+</header>
+<nav>
+  <a href="index.html">Home</a>
+  <a href="skills.html">Web Skills</a>
+  <a class="active" href="careers.html">Data &amp; Careers</a>
+</nav>
+<main>
+  <h2>Databases</h2>
+  <p>A database is an organized collection of data. Websites use databases to store things like user accounts, products, and messages. Data is kept in <strong>tables</strong> made of rows and columns, like this:</p>
+  <table>
+    <tr><th>ID</th><th>Name</th><th>Course</th></tr>
+    <tr><td>1</td><td>Alex</td><td>WEB 110</td></tr>
+    <tr><td>2</td><td>Sam</td><td>WEB 110</td></tr>
+  </table>
+  <ul>
+    <li><strong>Table:</strong> one collection of related data, such as Students.</li>
+    <li><strong>Record (row):</strong> one item in the table, such as one student.</li>
+    <li><strong>Field (column):</strong> one piece of information, such as Name.</li>
+    <li><strong>Primary key:</strong> a unique value, like ID, that identifies each record.</li>
+  </ul>
+  <div class="card">
+    <h3>Asking a database a question</h3>
+    <p>Databases are searched with a language called SQL. This request asks for every student in WEB 110:</p>
+    <pre>SELECT Name FROM Students WHERE Course = 'WEB 110';</pre>
+    <p>A web page asks the server for data, the server looks it up in the database, and the result is shown on the page.</p>
+  </div>
+
+  <h2>IT Careers</h2>
+  <p>Technology skills open many doors. Here are a few paths:</p>
+  <table>
+    <tr><th>Career</th><th>What you do</th><th>Useful skills</th></tr>
+    <tr><td>Web Developer</td><td>Builds and maintains websites</td><td>HTML, CSS, JavaScript</td></tr>
+    <tr><td>Network Administrator</td><td>Keeps networks running and secure</td><td>Networking, security</td></tr>
+    <tr><td>Database Administrator</td><td>Organizes, protects, and manages data</td><td>SQL, data design</td></tr>
+    <tr><td>Help Desk Technician</td><td>Helps people solve computer problems</td><td>Communication, troubleshooting</td></tr>
+  </table>
+
+  <h2>Job Search Tips</h2>
+  <ul>
+    <li>Write a clear r&eacute;sum&eacute; that lists your skills and projects.</li>
+    <li>Build a portfolio, like this website, to show employers what you can do.</li>
+    <li>Look for entry-level roles such as help desk to get started.</li>
+    <li>Keep learning. Technology changes quickly.</li>
+  </ul>
+  <div class="note"><strong>Takeaway:</strong> the skills in this course (HTML, CSS, JavaScript, and an understanding of data) are the starting point for many IT careers.</div>
+</main>
+<footer>WEB 110 Final Project &bull; Option 2: Website</footer>
+</body>
+</html>
